@@ -17,3 +17,5 @@
     * http://dl8aap.koch-carsten.de/projekte/antennen/70cm-colinear-antenne-aus-koaxkabel-9-db/
 * Spulenberechnung für gestockte 70cm Antenne
    * https://www.mikrocontroller.net/topic/104066
+* Build A 9 dB, 70cm, Collinear Antenna From CoaxBy N1HFX
+   * http://www.rason.org/Projects/collant/collant.htm
